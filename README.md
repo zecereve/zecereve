@@ -2,11 +2,8 @@
   <img src="./banner.png" alt="Ceren Vermez GitHub Banner" width="100%" />
 </p>
 
-<p align="center">
-  <img src="./profile.jpg" width="180" alt="Ceren Vermez" />
-</p>
 
-<h1 align="center">Hi, I'm Ceren Vermez 👋</h1>
+<h1 align="center">Hi, I'm Ceren Erdem 👋</h1>
 
 <h3 align="center">Geomatics Engineering Student | GIS & Remote Sensing | Web GIS Developer</h3>
 
